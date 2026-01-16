@@ -12,4 +12,4 @@ It only accesses Facebook Page data required to publish posts via the Facebook G
 
 No data is shared with third parties.
 
-For questions, contact: your@email.com
+For questions, contact: pee2472003@yahoo.com
